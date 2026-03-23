@@ -17,6 +17,7 @@ body {
   background: #f5f5f5;
   color: #111;
   overflow-y: auto;
+  overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -36,7 +37,7 @@ body {
 /* Make the iframe big and full-width */
 .figma-embed {
   display: block;
-  width: 100vw;       /* expand to the borders of the sides */
+  width: 100%;        /* match the page width exactly */
   height: 200vh;      /* taller than screen so not all visible at once */
   border: none;       /* remove default border */
 }
