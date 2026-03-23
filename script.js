@@ -1,0 +1,1 @@
+// Reserved for future interactions; current page is static.

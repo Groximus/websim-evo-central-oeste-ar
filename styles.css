@@ -1,0 +1,48 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+    "Segoe UI", sans-serif;
+  background: #f5f5f5;
+  color: #111;
+  overflow-y: auto;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Full-width layout */
+.page {
+  min-height: 100vh;
+}
+
+/* The iframe should touch left/right edges and be taller than the viewport
+   so the user scrolls vertically to see more of the prototype. */
+.frame-wrapper {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+}
+
+/* Make the iframe big and full-width */
+.figma-embed {
+  display: block;
+  width: 100vw;       /* expand to the borders of the sides */
+  height: 200vh;      /* taller than screen so not all visible at once */
+  border: none;       /* remove default border */
+}
+
+/* Remove body default margin in some browsers */
+html,
+body {
+  margin: 0;
+}
