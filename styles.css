@@ -37,8 +37,8 @@ body {
 /* Make the iframe big and full-width */
 .figma-embed {
   display: block;
-  width: 100%;        /* match the page width exactly */
-  height: 200vh;      /* taller than screen so not all visible at once */
+  width: 100vw;       /* span full viewport width */
+  height: 400vh;      /* double the previous height for more vertical scroll */
   border: none;       /* remove default border */
 }
 
